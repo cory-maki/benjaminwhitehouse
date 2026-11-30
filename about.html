@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>About Benjamin Whitehouse | Chartered Accountant &amp; AI Entrepreneur | Australia</title>
+<meta name="description" content="About Benjamin Whitehouse: Australian Chartered Accountant, founder of Process AI and the Viden Group, and former biochemist building AI for the accounting industry."/>
+<link rel="canonical" href="https://benjaminwhitehouse.netlify.app/about.html"/>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="About Benjamin Whitehouse | Chartered Accountant &amp; AI Entrepreneur | Australia"/>
+<meta property="og:description" content="About Benjamin Whitehouse: Australian Chartered Accountant, founder of Process AI and the Viden Group, and former biochemist building AI for the accounting industry."/>
+<meta property="og:image" content="https://benjaminwhitehouse.netlify.app/images/hero.jpg"/>
+<meta property="og:url" content="https://benjaminwhitehouse.netlify.app/about.html"/>
+<meta property="og:site_name" content="Benjamin Whitehouse"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://benjaminwhitehouse.netlify.app/#person",
+   "name": "Benjamin Whitehouse",
+   "jobTitle": "Chartered Accountant & AI Entrepreneur",
+   "url": "https://benjaminwhitehouse.netlify.app/",
+   "image": "https://benjaminwhitehouse.netlify.app/images/hero.jpg",
+   "description": "Benjamin Whitehouse is an Australian Chartered Accountant, Founder and CEO of the Viden Group and founder of Process AI Pty Ltd, developing AI-driven accounting automation for SMEs and insolvency professionals.",
+   "birthDate": "1965-11-30",
+   "nationality": "Australian",
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "AU"
+   },
+   "worksFor": [
+    {
+     "@type": "Organization",
+     "name": "Viden Group"
+    },
+    {
+     "@type": "Organization",
+     "name": "Process AI Pty Ltd"
+    }
+   ],
+   "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Chartered Accountant"
+   },
+   "knowsAbout": [
+    "Artificial intelligence in accounting",
+    "Accounts payable automation",
+    "Taxation",
+    "Business structuring",
+    "Corporate development",
+    "Capital raising",
+    "Biochemistry"
+   ],
+   "sameAs": [
+    "https://www.pinterest.com/benjaminwhitehouse01/",
+    "https://soundcloud.com/benjaminwhitehouse01",
+    "https://bio.site/BenjaminWhitehouse",
+    "https://linktr.ee/benjaminwhitehouse01",
+    "https://issuu.com/benjaminwhitehouse",
+    "https://my.archdaily.com/us/@benjamin-whitehouse",
+    "https://www.goodreads.com/user/show/198081890-benjamin-whitehouse",
+    "https://github.com/BenjaminWhitehouse",
+    "https://www.beatstars.com/benjaminwhitehouse",
+    "https://huggingface.co/BenjaminWhitehouse",
+    "https://www.tumblr.com/benjaminwhitehouse",
+    "https://bandcamp.com/benjaminwhitehouse01",
+    "https://vimeo.com/benjaminwhitehouse",
+    "https://wikialpha.co/wiki/User:Benjamin_Whitehouse",
+    "https://www.podbean.com/user-7GyJobcL1Hyj",
+    "https://www.reddit.com/user/benjaminwhitehouse01/",
+    "https://substack.com/@benjaminwhitehouse1",
+    "https://clarity.fm/benjamin-whitehouse",
+    "https://www.dailymotion.com/BenjaminWhitehouse",
+    "https://mastodon.social/@BenjaminWhitehouse"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://benjaminwhitehouse.netlify.app/#website",
+   "url": "https://benjaminwhitehouse.netlify.app/",
+   "name": "Benjamin Whitehouse",
+   "description": "Benjamin Whitehouse is an Australian Chartered Accountant, Founder and CEO of the Viden Group and founder of Process AI Pty Ltd, developing AI-driven accounting automation for SMEs and insolvency professionals.",
+   "publisher": {
+    "@id": "https://benjaminwhitehouse.netlify.app/#person"
+   },
+   "inLanguage": "en-AU"
+  },
+  {
+   "@type": "AboutPage",
+   "@id": "https://benjaminwhitehouse.netlify.app/about.html#webpage",
+   "url": "https://benjaminwhitehouse.netlify.app/about.html",
+   "name": "About Benjamin Whitehouse | Chartered Accountant & AI Entrepreneur | Australia",
+   "isPartOf": {
+    "@id": "https://benjaminwhitehouse.netlify.app/#website"
+   },
+   "mainEntity": {
+    "@id": "https://benjaminwhitehouse.netlify.app/#person"
+   }
+  }
+ ]
+}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/style.css"/>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(function(){
+  const _sb=supabase.createClient('https://aowblircaymwuymcmllh.supabase.co','eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFvd2JsaXJjYXltd3V5bWNtbGxoIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTIzMzExMjcsImV4cCI6MjA2NzkwNzEyN30.qS7jxVwu83zEYMvxNo7C_2dtVrSZ6wYIFiNtoN69UkQ');
+  const _cid='Benjamin Whitehouse';
+  async function loadSBLinks(){
+    const[{data:soc},{data:news}]=await Promise.all([
+      _sb.from('social_media').select('*').eq('client_id',_cid),
+      _sb.from('news_links').select('*').eq('client_id',_cid)
+    ]);
+    const render=(ids,data)=>ids.forEach(id=>{
+      const el=document.getElementById(id);
+      if(!el||!data)return;
+      el.innerHTML='';
+      data.forEach(l=>{
+        const a=document.createElement('a');
+        a.href=l.url;a.target='_blank';a.rel='noopener noreferrer';a.title=l.name;
+        a.innerHTML='<img src="'+l.icon+'" alt="'+l.name+'" style="width:30px;height:30px;border-radius:4px"/>';
+        el.appendChild(a);
+      });
+    });
+    render(['sml-soc-about'],soc);
+    render(['sml-news-about'],news);
+  }
+  document.addEventListener('DOMContentLoaded',loadSBLinks);
+})();
+</script>
+</head>
+<body>
+
+<!-- ══ NAV ═══════════════════════════════════════════════════════ -->
+<nav id="main-nav">
+  <a class="nav-logo" href="/">Benjamin<span> Whitehouse</span></a>
+  <ul class="nav-links">
+    <li><a href="/">Home</a></li>
+    <li><a class="active" href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ══ PAGE HERO ═════════════════════════════════════════════════ -->
+<div class="pg-hero">
+  <p class="eyebrow" style="color:rgba(255,255,255,.55)">Profile</p>
+  <h1>Benjamin Whitehouse</h1>
+  <p class="pg-sub">From biochemistry laboratory to Chartered Accountant to AI founder: three decades of building systems that work.</p>
+</div>
+
+<!-- ══ PROFILE CARD ══════════════════════════════════════════════ -->
+<div class="pc-wrap">
+  <div class="pc">
+    <div class="pc-ph"><img src="images/hero.jpg" alt="Portrait of Benjamin Whitehouse"/></div>
+    <div>
+      <div class="pc-nm">Benjamin Whitehouse</div>
+      <div class="pc-rl">Chartered Accountant &amp; AI Entrepreneur</div>
+      <div class="pc-lc">Australia</div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ ABOUT SECTIONS + SIDEBAR ══════════════════════════════════ -->
+<div class="am-wrap">
+  <div class="am-inner">
+    <div>
+
+      <div class="csec">
+        <p class="cey">Today</p>
+        <h2>Benjamin Whitehouse and AI for the Accounting Industry</h2>
+        <p>Benjamin Whitehouse is an Australian Chartered Accountant and technology founder whose current work sits at the intersection of accounting and artificial intelligence. He founded Process AI Pty Ltd to solve a problem he had watched businesses wrestle with for decades: the slow, error-prone and increasingly risky process of paying suppliers.</p>
+        <p>Process AI has developed an advanced Accounts Payable automation system for Xero that processes every invoice line item, manages purchase orders, and intelligently matches supplier identities with bank account details to reduce both data-entry errors and phishing risk. The reasoning behind that starting point is set out in <a href="accounts-payable-automation.html">why accounts payable suits AI first</a>, and Benjamin follows developments in open models through <a href="https://huggingface.co/BenjaminWhitehouse" target="_blank" rel="noopener">Benjamin’s Hugging Face profile</a>.</p>
+      </div>
+
+      <div class="csec">
+        <p class="cey">What's Next</p>
+        <h2>An Accounting System Without a Screen</h2>
+        <p>Building on that success, Benjamin is now developing a fully autonomous, AI-driven accounting and analytical system. Unusually, it is deliberately designed without a traditional user interface: rather than handing people another dashboard to click through, the system is built to do the work itself.</p>
+        <p>The platform is aimed at small and medium enterprises and at insolvency professionals, two groups for whom time, accuracy and clear analysis matter enormously. He explains the thinking in <a href="accounting-without-interface.html">his case for interface-free accounting</a>, and shares longer reflections in <a href="https://substack.com/@benjaminwhitehouse1" target="_blank" rel="noopener">his Substack newsletter</a>.</p>
+      </div>
+
+      <div class="csec">
+        <p class="cey">Accounting &amp; Advisory</p>
+        <h2>32 Years as a Chartered Accountant</h2>
+        <p>Benjamin Whitehouse moved into accounting after recognising how well his scientific training applied to commercial problems. He completed a Graduate Diploma of Accounting, qualified as a Chartered Accountant, and has spent the past 32 years in the accounting and advisory profession.</p>
+        <p>His specialisations include taxation, complex business structuring, corporate development and finance. He has supported everything from emerging businesses to established corporate groups, often on high-stakes restructuring, capital raising and strategic advisory mandates. Founders and executives can book time with him through <a href="https://clarity.fm/benjamin-whitehouse" target="_blank" rel="noopener">his Clarity.fm advisory page</a>.</p>
+      </div>
+
+      <div class="csec">
+        <p class="cey">Leadership</p>
+        <h2>Founder of the Viden Group</h2>
+        <p>Whitehouse is the Founder, CEO and a current Director of the Viden Group, a collection of entities operating across advisory, investment and development activities. The group brings together the three strands of his career: advice, capital and hands-on delivery.</p>
+        <p>He was also one of the founding directors and shareholders of ABL Corp Ltd, an Australian finance company, contributing to its establishment and growth before stepping down as a director. Readers interested in the technical side of his work can browse <a href="https://github.com/BenjaminWhitehouse" target="_blank" rel="noopener">his GitHub repositories</a>.</p>
+      </div>
+
+      <div class="csec">
+        <p class="cey">Origins &amp; Life</p>
+        <h2>A Scientist's Mindset, a Family Man's Priorities</h2>
+        <p>Benjamin's academic foundation is in the sciences: a Bachelor of Science majoring in Biochemistry and Zoology, followed by a Master of Science (Qualifying) in Biochemistry. He then spent six years in the biochemistry and genetic engineering industries, developing the analytical mindset, precision and systems thinking that still shape his approach to business.</p>
+        <p>Married for 32 years with three grown daughters, he divides his time between business and family holidays. He enjoys building, plastering and renovation work, runs and rides mountain bikes, and has completed more than eight 100km Oxfam Trailwalker events and four 96km Kokoda Challenges, raising over $20,000 for charity. He has written about <a href="endurance-lessons-building-ai.html">what endurance events teach founders</a>, and keeps track of <a href="https://www.goodreads.com/user/show/198081890-benjamin-whitehouse" target="_blank" rel="noopener">his reading on Goodreads</a>.</p>
+      </div>
+
+    </div>
+
+    <aside class="sidebar-facts">
+      <div class="sb-box">
+        <div class="sb-title">Quick Facts</div>
+        <div class="fr"><span class="fl">Full Name</span><span class="fv">Benjamin Whitehouse</span></div>
+        <div class="fr"><span class="fl">Born</span><span class="fv">30 November 1965</span></div>
+        <div class="fr"><span class="fl">Based In</span><span class="fv">Australia</span></div>
+        <div class="fr"><span class="fl">Current Roles</span><span class="fv">Founder &amp; CEO, Viden Group; Founder, Process AI</span></div>
+        <div class="fr"><span class="fl">Qualifications</span><span class="fv">BSc, MSc (Qual), Grad Dip Accounting, Chartered Accountant</span></div>
+        <div class="fr"><span class="fl">Charity</span><span class="fv">8+ Oxfam Trailwalkers, 4 Kokoda Challenges, $20,000+ raised</span></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ══ SOCIAL + PRESS ACCORDION ══════════════════════════════════ -->
+<div class="acc-section" style="background:var(--off)">
+  <div class="acc-wrap">
+    <button class="acc-btn" onclick="tog(this,'s-about')">Follow Benjamin Whitehouse on Social Media <span class="chevron">&#8964;</span></button>
+    <div class="acc-body" id="s-about"><div id="sml-soc-about" class="social-media-list"></div></div>
+    <button class="acc-btn" onclick="tog(this,'n-about')">Benjamin Whitehouse in the Press <span class="chevron">&#8964;</span></button>
+    <div class="acc-body" id="n-about"><div id="sml-news-about" class="social-media-list"></div></div>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2026 Benjamin Whitehouse. All rights reserved. &nbsp;|&nbsp; <a href="privacy.html">Privacy Policy</a></p>
+</footer>
+
+<script>
+function tog(btn,id){
+  const c=document.getElementById(id),open=c.classList.contains('open');
+  document.querySelectorAll('.acc-body').forEach(e=>e.classList.remove('open'));
+  document.querySelectorAll('.acc-btn').forEach(e=>e.classList.remove('open'));
+  if(!open){c.classList.add('open');btn.classList.add('open');}
+}
+</script>
+</body>
+</html>

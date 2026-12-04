@@ -23,10 +23,10 @@
    "@type": "Person",
    "@id": "https://benjaminwhitehouse.netlify.app/#person",
    "name": "Benjamin Whitehouse",
-   "jobTitle": "Chartered Accountant & AI Entrepreneur",
+   "jobTitle": "Business Advisor & Company Founder",
    "url": "https://benjaminwhitehouse.netlify.app/",
    "image": "https://benjaminwhitehouse.netlify.app/images/hero.jpg",
-   "description": "Benjamin Whitehouse is an Australian Chartered Accountant, Founder and CEO of the Viden Group and founder of Process AI Pty Ltd, developing AI-driven accounting automation for SMEs and insolvency professionals.",
+   "description": "Benjamin Whitehouse is an Australian business advisor, Chartered Accountant and company founder with 32 years in taxation, complex business structuring, corporate development and capital raising. He is the Founder, CEO and a Director of the Viden Group, a founding director of ABL Corp Ltd, and the founder of Process AI Pty Ltd.",
    "nationality": "Australian",
    "address": {
     "@type": "PostalAddress",
@@ -47,12 +47,16 @@
     "name": "Chartered Accountant"
    },
    "knowsAbout": [
-    "Artificial intelligence in accounting",
-    "Accounts payable automation",
-    "Taxation",
+    "Business advisory",
+    "Business strategy",
     "Business structuring",
+    "Taxation",
     "Corporate development",
     "Capital raising",
+    "Corporate finance",
+    "Business restructuring",
+    "Entrepreneurship",
+    "Corporate leadership",
     "Biochemistry"
    ],
    "sameAs": [
@@ -83,7 +87,7 @@
    "@id": "https://benjaminwhitehouse.netlify.app/#website",
    "url": "https://benjaminwhitehouse.netlify.app/",
    "name": "Benjamin Whitehouse",
-   "description": "Benjamin Whitehouse is an Australian Chartered Accountant, Founder and CEO of the Viden Group and founder of Process AI Pty Ltd, developing AI-driven accounting automation for SMEs and insolvency professionals.",
+   "description": "Benjamin Whitehouse is an Australian business advisor, Chartered Accountant and company founder with 32 years in taxation, complex business structuring, corporate development and capital raising. He is the Founder, CEO and a Director of the Viden Group, a founding director of ABL Corp Ltd, and the founder of Process AI Pty Ltd.",
    "publisher": {
     "@id": "https://benjaminwhitehouse.netlify.app/#person"
    },
@@ -111,7 +115,7 @@
       el.innerHTML='';
       data.forEach(l=>{
         const a=document.createElement('a');
-        a.href=l.url;a.target='_blank';a.rel='noopener noreferrer';a.title=l.name;
+        a.href=String(l.url||"").replace(/\?+$/,"");a.target='_blank';a.rel='noopener noreferrer';a.title=l.name;
         a.innerHTML='<img src="'+l.icon+'" alt="'+l.name+'" style="width:30px;height:30px;border-radius:4px"/>';
         el.appendChild(a);
       });

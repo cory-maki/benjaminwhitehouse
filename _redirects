@@ -1,0 +1,8 @@
+# Standardise on .html URLs (matches canonicals, sitemap and Bunny site)
+/index.html                       /                                     301!
+/about                            /about.html                           301!
+/contact                          /contact.html                         301!
+/privacy                          /privacy.html                         301!
+/accounts-payable-automation      /accounts-payable-automation.html     301!
+/accounting-without-interface     /accounting-without-interface.html    301!
+/endurance-lessons-building-ai    /endurance-lessons-building-ai.html   301!

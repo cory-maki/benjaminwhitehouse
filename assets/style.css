@@ -186,3 +186,13 @@ a.ci-val:hover{color:#fff}
   .art-body{grid-template-columns:1fr}.art-sidebar-box{position:static}
   .art-hero{padding:40px 1.2rem 60px}.art-hero-title{font-size:1.7rem}
 }
+
+/* Mobile nav spacing: keep name clear of menu at small widths */
+@media(max-width:480px){
+  nav{gap:1rem}
+  .nav-links{gap:1.25rem;flex-shrink:0}
+  .nav-logo{line-height:1.25}
+}
+@media(max-width:360px){
+  .nav-links{gap:1rem}
+}
